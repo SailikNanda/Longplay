@@ -1,0 +1,6 @@
+{
+  "name": "Longplay",
+  "description": "Music streaming for long listening with curated mood playlists, Audius catalog, mainstream search, and continuous playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

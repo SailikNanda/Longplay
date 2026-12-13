@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Longplay</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_settings">Settings</string>
+    <string name="home_headline">Good listening</string>
+    <string name="home_subtitle">Long tracks, no interruptions. Pick a mood and let it run.</string>
+    <string name="section_curated_moods">Curated moods</string>
+    <string name="section_trending_now">Trending now</string>
+    <string name="section_longplay_picks">Longplay picks</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_play_all">Play all</string>
+    <string name="action_shuffle_play">Shuffle</string>
+    <string name="action_save">Save</string>
+    <string name="action_clear">Clear</string>
+    <string name="search_placeholder">Songs, artists, or albums</string>
+    <string name="search_prompt_title">Explore the catalog</string>
+    <string name="search_prompt_subtitle">Search independent full tracks on Audius and mainstream songs via iTunes.</string>
+    <string name="library_title">Your library</string>
+    <string name="library_liked_songs">Liked Songs</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_youtube_title">YouTube key for full songs</string>
+    <string name="settings_youtube_description">Mainstream tracks play as 30-second previews by default. Paste a free YouTube Data API v3 key to play full songs in YouTube\'s player. Stored on this device only.</string>
+    <string name="now_playing_from">Playing from</string>
+    <string name="queue_title">Up Next</string>
+</resources>

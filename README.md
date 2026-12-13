@@ -1,29 +1,9 @@
-# Welcome to your Lovable project
+# Longplay (Android)
 
-This project was built with [Lovable](https://lovable.dev).
+Longplay is a native Android music streaming app built with **Kotlin**, **Jetpack Compose**, **Material 3**, and **Media3 ExoPlayer**.
 
-## Build with Lovable
-
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+## Features
+- **Curated Mood Playlists**: *Deep Focus*, *Night Drive*, *Slow Morning*, and *Everything* with custom editorial cover art and instant playback.
+- **Live Audius Catalog**: Full-length streaming of trending and searchable independent music with TTL caching and retry resilience.
+- **Mainstream Search & Optional YouTube Full Playback**: Searches iTunes (30-second previews) alongside Audius (deduplicated, prioritizing full tracks). Paste a free YouTube Data API v3 key in Settings to play mainstream tracks in full via an embedded YouTube player with persistent match caching and automatic preview fallback.
+- **Native Continuous Player**: Media3 ExoPlayer with audio focus, live equalizer indicator, scrub-safe seek bar, true Fisher-Yates shuffle history, 3-state repeat (`Off` / `All` / `One`), Up Next queue sheet, and Liked Songs collection.
